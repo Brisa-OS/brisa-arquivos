@@ -2,11 +2,17 @@
 
 # Brisa Arquivos
 
+<p align="center"><img src="docs/tela.png" width="80%" alt="Screenshot on the tablet"></p>
+
 Touch file manager with NAS (SMB and SFTP) and USB drives.
 
 Part of **[Brisa OS](https://github.com/Brisa-OS/brisa-os)**, a lightweight, touch-first Linux system for the Ainol
 Novo 7 tablet (Allwinner A13). Development happens in `brisa-os`; this repository is a copy synced on every
 release, for those who want to study or reuse just this program. The interface is in Brazilian Portuguese and English.
+
+## How to use
+
+Tap a folder to enter and a file to open it in the right app; each item's **⋮** copies, moves, renames and deletes. Places are on the left: internal storage, SD card, USB drive and NAS (SMB)
 
 ## Hardware
 
